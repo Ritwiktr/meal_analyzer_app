@@ -26,9 +26,9 @@ flutter pub get
 echo "🔍 Checking Flutter environment..."
 flutter doctor
 
-# Build release APK
-echo "🔨 Building release APK..."
-flutter build apk --release
+# Build release APK with API key
+echo "🔨 Building release APK with API key..."
+flutter build apk --release --dart-define=GEMINI_API_KEY=$GEMINI_API_KEY
 
 # Check if APK was created
 if [ -f "build/app/outputs/flutter-apk/app-release.apk" ]; then
