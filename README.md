@@ -147,11 +147,6 @@ If you encounter any issues:
   - Analytics dashboard
   - Cross-platform support
 
-## 📞 Contact
-
-- **Developer**: Your Name
-- **Email**: your.email@example.com
-- **GitHub**: [@yourusername](https://github.com/yourusername)
 
 ---
 
